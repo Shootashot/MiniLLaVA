@@ -1,0 +1,26 @@
+# === 忽略大文件和权重 ===
+weights/
+output/
+output_sft/
+sft_final_model/
+*.pt
+*.bin
+*.safetensors
+*.pth
+
+# === 忽略数据集 ===
+data/*
+
+!data/
+!data/*.py
+
+*.jpg
+*.png
+*.json
+
+# === 忽略环境和缓存 ===
+__pycache__/
+.vscode/
+.idea/
+venv/
+*.log
